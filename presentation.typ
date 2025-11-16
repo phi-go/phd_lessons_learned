@@ -136,7 +136,7 @@
 
 #title-slide()
 
-== My PhD Journey
+== Numbers
 
 #slide[
   #v(2em)
@@ -169,7 +169,7 @@
 
 #slide[
   #align(center)[
-  *Choosing a paper topic*
+  Research topic
 
   #v(1cm)
 
@@ -186,7 +186,7 @@
 
 ]
 
-== Choosing a paper topic
+== Choosing a research topic
 
 #slide[
   #pdfpc.speaker-note(```md
@@ -205,37 +205,49 @@
 
   #pause
 
-  - Science is not amassing an endless heap of knowledge, things get forgotten.
+  - Science is not amassing an a heap of knowledge, active knowledge is limited.
 
   #pause
 
-  - *Filter*: Especially for Top Tier conferences the topic needs to be interesting *hype*.
-    - Papers, talks, blogs, talk with people.
+  - Especially for Top Tier conferences the topic needs to be interesting.
+    //(Papers, talks, blogs, talk with people, ...)
 
   #pause
 
-  - *Options*: Do work on something requires resources, time, or knowledge. The fewer other people can replicate this the less likely there is no concurrent work.
-    - Time 
+  - Opportunities: resources, knowledge, or a perspective others do not have. // The fewer other people can replicate this the less likely there is no concurrent work.
 
   #pause
 
-  - Think about a the paper storyline before commiting to a project. Play through possible outcomes of the experiments.
-
-  #pause
-
-  - Assess feasibility and risk: if it's clear something will work, just implement it; if uncertain, prototype the riskiest parts first (known unknowns vs. unknown unknowns)
+  - Think about a paper storyline before commiting to a project. What experiments?
 ]
 
 == Working on a project
 
 #slide[
-  - Find someone that is willing to discuss project specifics (curse of knowledge)—That person is not Thorsten
 
-  - Regular meetings even if progress is slow, just to ground yourself. Weekly review, planned / done.
+  #pause
+
+  - Find someone that is willing to discuss project specifics
+    #pause
+    - That person is not Thorsten
+
+  #pause
+
+  - Regular meetings even if progress is slow, just to ground yourself. // Weekly review, planned / done.
+
+  #pause
 
   - Be honest with yourself. Not everything can work out.
 
-  - Do not expect others to solve problems for you, they likely do not have the time or knowledge.
+  // #pause
+
+  // - Do not expect others to solve problems for you, they likely do not have the time or know enough about the project.
+
+  #pause
+
+  - Work on risky parts first.
+    - Spend as little time as possible on things you know will work,
+      focus on things you don't know.
 ]
 
 == Time Management & Planning
@@ -256,11 +268,17 @@
 
   - You should have one main project and one side project. Have a Fallback.
 
-  - Work on the side project a little bit every day. Reduces the cost of context switching, as the caches stay warm. (I suck at this.)
+  #pause
 
-  - Set boundaries on "helping out" projects; you cannot do everything, and it's okay to say no.
+  - Work on the side project a little bit every day this reduces the cost of context switching.
 
-  - Approach teaching and admin work strategically—do them for connections, experience, and goodwill, but don't let them dominate
+  #pause
+
+  - Set boundaries on helping out, it's okay to say no.
+
+  // #pause
+
+  // - Approach teaching and admin work strategically—do them for connections, experience, and goodwill, but don't let them dominate
 
   // *The reality:*
   //
@@ -312,11 +330,11 @@
 
   #pause
 
-  - Build a storyline first; it also guides what to work on, a draft is enough.
+  - Storyline first, also helps deciding what needs to be done.
 
-  #pause
+  // #pause
 
-  - You need your experiment results before you can really start writing. Though, a subset can already be enough.
+  // - You need your experiment results before you can really start writing. Though, a subset can already be enough.
 
   #pause
 
@@ -324,11 +342,11 @@
 
   #pause
 
-  - You need other people to read over your paper they will detect where things are unclear.
+  - You need other people to read over your paper.
 
   #pause
 
-  - Writing quality is crucial for the acceptance of a paper.
+  - Writing is crucial for the acceptance of a paper.
 ]
 
 == Paper Writing - Target Audience
@@ -337,20 +355,26 @@
   - Always write for your target audience, which is not yourself #pause and sadly not other people interested in this topic #pause, it's the reviewers.
     #pause
     - Reviewers will not read your paper closely, they do not have the time. *Repeat important points.*
-    - Reviewers will have some initial preconception of what you are doing, which can be way off the mark. *Be very clear what and why you did things.*
+    - Reviewers will have a preconception of what they think you are doing, which can be way off. *Be very clear what and why you did things.*
     - Reviewers will look for reasons to throw your paper out. *Avoid giving them reasons.*
 ]
 
-== Paper Writing - What I keep in mind
+== Paper Writing - Writing
 #slide[
   - Be concise and clear-this requires practice / experience.
+
+    #pause
+
   - Do not use "this", references make things unclear. Instead, repeat what you are talking about.
+
   - Paragraphs build up context with a payoff at the end.
-  - Avoid forward references, except to stop reviewer brain (as in you know reviewers will ask for something but you really cannot change the storyline to address this earlier).
-  - Do use contextual transitions. However, Furthermore, ...
+
+  - Avoid forward references, except to stop reviewer brain (as in you know reviewers will ask for something but you cannot change the storyline to address this earlier).
+
+  - Do use contextual transitions: However, Furthermore, ...
 ]
 
-== Dealing with Rejections & Reviews
+== Reviews
 
 #slide[
   #pdfpc.speaker-note(```md
@@ -362,24 +386,18 @@
 
   #pause
 
-  *Everyone gets rejected:*
-
-  #pause
-
   - Expect rejection as part of the process, be surprised by positive outcomes.
 
   #pause
 
-  - All you can control is writing the best paper possible; you cannot control reviewers or their decisions
+  - All you can control is writing the best paper possible; you cannot control reviewers or their decisions.
 
   #pause
 
-  - Sometimes reviewers are right. Extract the useful feedback and ignore the rest.
+  - Reviewers can be right. Extract the useful feedback and ignore the rest.
 ]
 
-= Personal & Mental Health
-
-== Work-Life Balance
+== Personal
 
 #slide[
   #pdfpc.speaker-note(```md
@@ -395,17 +413,35 @@
 
   #pause
 
-  - It's ok to get stressed, however, you need to exercise to get rid of these chemicals.
+  - It's ok to get stressed, however, you need to exercise to get rid of built up chemicals.
+
+  #pause
+
     - Stress causes release of adrenalin and cortisol, body expects to fight or flight.
+
+  #pause
+
     - These released chemicals are used up during exercise. Adverse effects otherwise.
+
+  #pause
+
   - What exercise? The one you like and will actually do. Walking is already enough effort.
 
   #pause
 
-  - Burnout is losing the expectation of reward for your effort.
+  - Burnout is expecting that the reward is not worth the effort.
+
+  #pause
+
     - Find small wins to get the sense of reward back. This is a positive feedback loop that will affect every aspect of your life.
-    - You can work long hours on something but only if you truly believe it is worth it.
-    - (You cannot trick yourself into believing something.)
+
+  // #pause
+
+    // - You can work long hours on something but only if you truly believe it is worth it.
+
+  // #pause
+
+    // - (You cannot trick yourself into believing something.)
 
   // #pause
   //
@@ -436,45 +472,36 @@
   // - Don't compare yourself to others' highlight reels—comparison is the thief of all joy. Only compare yourself with your past self
 ]
 
-= Summary
+= Questions!
 
-== Key Takeaways
+// == Key Takeaways
 
 #slide[
-  #pause
 
-  - *Choosing a paper topic:* Find something that is hype and easy for you to do.
-
-  #pause
+  - *Choosing a paper topic:* Find something that is hype and easy only for you.
 
   - *Working on a project:* Do not work in isolation.
 
-  #pause
-
   - *Time Management:* Focus on your projects.
 
-  #pause
+  - *Paper Writing*: Storyline and good writing takes time.
 
-  - *Paper Writing*: Focus on storyline and good writing takes time.
-
-  #pause
-
-  - *Mental Health*: Exercise.
+  - *Mental Health*: Exercise and appreciate more.
 
 ]
 
-== 
-
-#slide[
-  #align(center + horizon)[
-    #v(2em)
-    #text(size: 32pt, weight: "bold")[Questions!]
-    #v(1.5em)
-    *PhD Lessons Learned*
-
-    // #text(size: 16pt, weight: "bold")[Philipp Görz]
-  ]
-]
+// == 
+// 
+// #slide[
+//   #align(center + horizon)[
+//     #v(2em)
+//     #text(size: 32pt, weight: "bold")[Questions!]
+//     #v(1.5em)
+//     *PhD Lessons Learned*
+// 
+//     // #text(size: 16pt, weight: "bold")[Philipp Görz]
+//   ]
+// ]
 
 // #show: appendix
 //
